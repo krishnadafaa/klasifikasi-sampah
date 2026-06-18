@@ -15,7 +15,7 @@ Tujuan utama dari proyek ini adalah memanfaatkan *Deep Learning* untuk mengenali
 - Vegetation
 
 ## Teknologi yang Digunakan
-- **Python 3.x**
+- **Python 3.10**
 - **TensorFlow / Keras** (Arsitektur Model & Pelatihan)
 - **Streamlit** (Pengembangan Antarmuka Web)
 - **Pillow & NumPy** (Pemrosesan Gambar)
