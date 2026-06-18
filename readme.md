@@ -1,9 +1,9 @@
 # Waste Classification AI
 
-Aplikasi web berbasis Machine Learning untuk mengklasifikasikan jenis sampah ke dalam 9 kategori berbeda. Proyek ini dibangun menggunakan arsitektur **MobileNetV2** (Transfer Learning) dengan TensorFlow/Keras untuk pemrosesan model, dan **Streamlit** untuk antarmuka pengguna interaktif.
+Aplikasi web berbasis Machine Learning untuk mengklasifikasikan jenis sampah ke dalam 9 kategori berbeda. Proyek ini dibangun menggunakan arsitektur **MobileNetV2** (Transfer Learning) dengan TensorFlow/Keras untuk pemodelan, dan **Streamlit** untuk antarmuka pengguna interaktif.
 
 ## Deskripsi Proyek
-Tujuan utama dari proyek ini adalah memanfaatkan *Deep Learning* untuk mengenali dan memilah sampah berdasarkan gambar. Model telah dilatih menggunakan dataset gambar sampah dan mampu mengenali kelas-kelas berikut:
+Tujuan utama dari proyek ini adalah memanfaatkan *Deep Learning* untuk mengenali dan memilah sampah berdasarkan gambar. Model telah dilatih menggunakan dataset *RealWaste* dan mampu memprediksi kelas-kelas berikut:
 - Cardboard
 - Food Organics
 - Glass
@@ -15,17 +15,18 @@ Tujuan utama dari proyek ini adalah memanfaatkan *Deep Learning* untuk mengenali
 - Vegetation
 
 ## Teknologi yang Digunakan
-- **Python 3.10**
-- **TensorFlow / Keras** (Pembuatan dan pelatihan model)
-- **Streamlit** (Pengembangan antarmuka web)
-- **Pillow / NumPy** (Pemrosesan gambar)
-- **Matplotlib / Seaborn** (Visualisasi data dan evaluasi)
+- **Python 3.x**
+- **TensorFlow / Keras** (Arsitektur Model & Pelatihan)
+- **Streamlit** (Pengembangan Antarmuka Web)
+- **Pillow & NumPy** (Pemrosesan Gambar)
+- **Matplotlib & Seaborn** (Visualisasi Evaluasi Model)
 
-## Struktur Direktori
+## Struktur Repositori
+Berikut adalah file utama yang disertakan dalam repositori ini:
+
 ```text
-├── app.py                      # Skrip utama untuk menjalankan web Streamlit
-├── klasifikasiSampah.ipynb     # Jupyter Notebook berisi proses training dan evaluasi model
-├── model_sampah.h5             # Model Deep Learning yang telah dilatih
-├── requirements.txt            # Daftar dependensi library Python
-├── README.md                   # Dokumentasi proyek
-└── .gitignore                  # Konfigurasi file yang diabaikan oleh Git
+├── app.py                           # Skrip utama untuk menjalankan web Streamlit
+├── klasifikasiSampah.ipynb          # Notebook berisi proses EDA, preprocessing, dan training
+├── model_klasifikasi_sampah.h5      # Model Deep Learning yang telah dilatih dan siap pakai
+├── .gitignore                       # Konfigurasi file yang tidak diunggah ke repositori
+└── readme.md                        # Dokumentasi proyek
